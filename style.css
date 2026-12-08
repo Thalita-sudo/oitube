@@ -24,7 +24,7 @@ header{
 
 nav{
   grid-area: menu;
-  background-color: white;
+  background-color: rgb(34, 33, 33);
   padding: 20px;
 }
 
@@ -34,7 +34,7 @@ nav h2{
 
 nav a {
   display: block;
-  color: black;
+  color: rgb(230, 226, 226);
   text-decoration: none;
   margin-bottom: 15px;
 }

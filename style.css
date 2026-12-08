@@ -17,23 +17,25 @@ body{
 header{
   grid-area: header;
   background-color: #202020;
-  color: #000000;
+  color: white;
   padding: 20px;
   text-align: center;
 }
 
 nav{
-  grid-area: menu;
+  grid-area: sidebar;
   background-color: black;
   padding: 20px;
   display: flex;
-  gap: 20px;
-  align-items: center;
+  gap: 15px;
+  flex-direction: column;
 }
 
-nav h2{
-  margin-bottom: 20px;
+nav a:houver{
+  color: #cccccc;
+  text-decoration: none;
 }
+
 
 nav a {
   color:white;
@@ -65,6 +67,7 @@ main h2{
   width: 100%;
   height: 150px;
   object-fit: cover;
+  border-radius: 3px;
 
 }
 
@@ -74,8 +77,9 @@ main h2{
 }
 
 .video h3{
+  font-size: 14px;
   margin-top: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
 }
 
 .video p{

@@ -26,6 +26,9 @@ nav{
   grid-area: menu;
   background-color: black;
   padding: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
 }
 
 nav h2{
@@ -33,10 +36,8 @@ nav h2{
 }
 
 nav a {
-  display: block;
-  color: white;
+  color:white;
   text-decoration: none;
-  margin-bottom: 15px;
 }
 
 main{

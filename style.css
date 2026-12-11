@@ -19,7 +19,7 @@ header{
   align-items: center;
   gap: 15px;
   grid-area: header;
-  background-color: #b4adad;
+  background-color: gray;
   color: white;
   padding: 20px;
   text-align: center;

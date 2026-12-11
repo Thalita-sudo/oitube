@@ -15,12 +15,30 @@ body{
 }
 
 header{
+  display: flex;
+  align-items: center;
+  gap: 15px;
   grid-area: header;
   background-color: #b4adad;
   color: white;
   padding: 20px;
   text-align: center;
 }
+
+header input{
+  width: 400px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1 px solid;
+}
+
+header button{
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+
 
 nav{
   grid-area: sidebar;
